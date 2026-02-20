@@ -6,16 +6,13 @@ This isn't a generic best-practice summary. It reflects the experience and opini
 
 ## What's covered
 
-- **Email authentication** — SPF, DKIM, DMARC setup and troubleshooting
-- **Metrics** — Complete reference including the open rate problem, CTOR, and business outcome metrics
-- **List building** — Forms, popups, lead magnets, single vs double opt-in, source tracking
-- **Segmentation** — Demographics, engagement, RFM analysis, dynamic vs static segments, when *not* to segment
-- **Data collection** — Zero/first/second/third-party data, hygiene, privacy compliance (GDPR, CAN-SPAM, CCPA)
-- **Personalisation** — Merge tags across ESPs, conditional content, fallback values
-- **Copywriting** — Subject lines, CTAs, email anatomy, spam trigger avoidance
-- **Automation** — Trigger types, welcome sequences, abandoned cart, re-engagement, drip campaigns
-- **ESP selection** — Five-factor evaluation framework for choosing a platform
-- **Transactional vs marketing email** — Legal and infrastructure distinctions
+- **[Authentication](email-marketing/authentication.md)** — SPF, DKIM, DMARC setup and troubleshooting; transactional vs marketing email
+- **[List building](email-marketing/list-building.md)** — Forms, lead magnets, single vs double opt-in, subscriber source tracking
+- **[Segmentation and data](email-marketing/segmentation-and-data.md)** — Segmentation types, dynamic vs static segments, data hygiene, privacy compliance, personalisation and merge tags
+- **[Copywriting](email-marketing/copywriting.md)** — Subject lines, email anatomy, CTAs, spam trigger avoidance
+- **[Automation and sequences](email-marketing/automation-and-sequences.md)** — Automation triggers, welcome sequences, abandoned cart, re-engagement, campaign goal-setting
+- **[Deliverability and metrics](email-marketing/deliverability.md)** — How inbox placement works, getting out of spam, IP warming, full metrics reference, Gmail Promotions tab, MIME structure
+- **[ESP selection and reference](email-marketing/esp-and-reference.md)** — Five-factor ESP evaluation framework, legislation quick reference (CAN-SPAM, GDPR, CASL, CCPA), common mistakes, glossary
 
 ## Usage
 
@@ -33,11 +30,11 @@ Clone the repo, then add the skill directory path to your project or user settin
 
 ### Claude.ai
 
-Add the contents of `email-marketing/SKILL.md` as custom instructions in a [Claude.ai project](https://claude.ai).
+Add the contents of [`email-marketing/SKILL.md`](email-marketing/SKILL.md) as custom instructions in a [Claude.ai project](https://claude.ai).
 
 ### API / other integrations
 
-Include the contents of `email-marketing/SKILL.md` in your system prompt.
+Include the contents of [`email-marketing/SKILL.md`](email-marketing/SKILL.md) in your system prompt.
 
 ## Examples
 
