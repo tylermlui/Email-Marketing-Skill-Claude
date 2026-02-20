@@ -1,12 +1,33 @@
 ---
 name: email-marketing/copywriting
 description: >
-  Subject line best practices and email copywriting principles covering the five
-  subject line elements, email anatomy, CTAs, spam trigger avoidance, and legal
-  requirements. Reference this when writing or reviewing email copy.
+  Email copywriting principles covering why sender name drives opens more than
+  subject lines, the five subject line elements, email anatomy, CTAs, spam
+  trigger avoidance, and legal requirements. Reference this when writing or
+  reviewing email copy.
 ---
 
 # Subject Lines and Copywriting
+
+## The Real Reason People Open Emails
+
+The email marketing industry is obsessed with subject lines. Subject lines matter. But they're not the primary reason people open emails.
+
+The sender name is.
+
+When someone scans their inbox, the first thing that registers is who it's from. Recognised sender with a positive association: they open it. The subject line is a tiebreaker, not the deciding factor.
+
+Consistency is non-negotiable. Send from the same name every time. Don't rotate between brand name, a team member's name, and a department name. Recognition is built through repetition. Disrupt it and you lose the thing that actually gets emails opened.
+
+The from name must match what subscribers signed up for. Signed up for WidgetCo: send from WidgetCo. Not "The WidgetCo Team". Not "Sarah at WidgetCo". Not noreply@. The closer the from name matches expectations, the stronger the recognition signal.
+
+Sporadic sending destroys sender familiarity. Every send reinforces recognition. Every gap erodes it. One of the strongest arguments for a consistent cadence.
+
+Welcome sequences are critical here. The first few emails are when recognition and trust form. A poor welcome experience doesn't just waste the high-engagement window; it prevents the sender familiarity that drives long-term opens from developing at all.
+
+The subject line gets them to open an email they're on the fence about. The sender name gets them to open it without thinking. Be a sender worth recognising first.
+
+---
 
 ## Subject Lines
 
