@@ -65,3 +65,4 @@ Detailed reference material is split across topic files in this directory:
 - **[automation-and-sequences.md](automation-and-sequences.md)** — Automation triggers, welcome sequences, abandoned cart, re-engagement, campaign goal-setting
 - **[deliverability.md](deliverability.md)** — How deliverability works, getting out of spam, IP warming, metrics reference, Gmail Promotions tab, MIME structure
 - **[esp-and-reference.md](esp-and-reference.md)** — ESP evaluation framework, legislation quick reference (CAN-SPAM, GDPR, CASL, CCPA), common mistakes, glossary
+- **[impact-sizing.md](impact-sizing.md)** — How to size the potential impact of email experiments: model types, formula mechanics, input gathering, sample size planning, common mistakes
